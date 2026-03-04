@@ -1,0 +1,16 @@
+@media (max-width: 578px) {
+  .hero-section {
+    height: 100vh;
+  }
+  .hero-section > img {}
+  .hero-overlay {
+    padding: 2rem 1rem;
+  }
+  .hero-overlay > h2 {
+    width: 100%;
+    font-size: 1.4rem;
+  }
+  .hero-overlay > p {
+    width: 80%;
+  }
+}
